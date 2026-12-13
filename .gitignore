@@ -1,0 +1,10 @@
+__pycache__/
+.pytest_cache/
+*.pyc
+users.json
+texts.json
+history.json
+counter.json
+signs.json
+.venv/
+venv/
